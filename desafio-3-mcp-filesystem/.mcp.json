@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "fs": {
+      "type": "stdio",
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "C:\\Users\\fer y marce\\curso21\\docs-abejas"
+      ]
+    }
+  }
+}
